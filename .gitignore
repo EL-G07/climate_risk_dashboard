@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+env/
+.DS_Store
+static/tanzania_interactive.html
+*.db
+*.sqlite
+.ipynb_checkpoints/
+*.ipynb
